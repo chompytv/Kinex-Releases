@@ -1,0 +1,19 @@
+name: Publish Kinex beta 1
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: sha256sum --check Kinex.exe.sha256
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create v1.0.0-beta.1 Kinex.exe Kinex.exe.sha256 --target "$GITHUB_SHA" --prerelease --title "Kinex v1.0.0-beta.1" --notes-file RELEASE-NOTES.md
