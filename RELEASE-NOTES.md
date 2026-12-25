@@ -1,19 +1,26 @@
-# Kinex v1.0.0-beta.1
+# Kinex v1.0.0-beta.2
 
-Download **Kinex.exe** below and double-click it on Windows x64. Microsoft Edge and .NET Framework 4.8 are required. Node.js is bundled. This beta is unsigned.
+## Automatic roster sync
 
-## What's included
+Open Kinex before entering the world. The real roster now starts listening automatically, including after a reload. The dashboard still shows connection status.
 
-- A local roster for up to nine characters with a pinnable main character and compact mode.
-- Farm Next recommendations, weekly Kina forecasts, and separate single and double claim timers.
-- Personal and shared Craft and Buy allowances that expire Wednesday at 2 AM EST. Conquest and Transcendence play counts remain manual.
-- Settings → Check for Updates for future releases. Close Kinex before replacing the executable. Saved data stays on your PC.
+### Changes since beta.1
 
-## Optional sync and beta limitations
+- Removed **Start Sync** from the dashboard.
+- Added **Pause Sync**, **Resume Sync** and **Restart Sync** under **Settings → Roster Sync**. Pause before switching game accounts. Reopening Kinex starts sync again.
+- If the reader stops or fails to start, Kinex retries after 15 seconds. Use **Restart Sync** to retry immediately.
 
-Kinex starts offline. Manual entry works without a capture driver. Optional passive sync requires a separate [Npcap installation](https://npcap.com/). Check the [AION 2 Global rules](https://www.plaync.com/policy/operation/aion2global/en) before using it. Kinex is an independent companion app.
+### Updating and troubleshooting
 
-Start Sync before entering the world. If a count is unknown, open the relevant menu in game or enter it manually. Only a verified full shared Buy counter can be filled automatically. Enter lower shared Buy values and combat power manually.
+Close Kinex and replace the old executable with the new **Kinex.exe**. Your local roster and settings stay in place. Windows x64, Microsoft Edge and .NET Framework 4.8 are required. This beta is unsigned.
 
-**SHA-256 for Kinex.exe**  
-`f5b32f62436de9fe3ef9049c75e77f2693c33bcbf1e035c2d43299e27e94e28d`
+Passive sync requires [Npcap](https://npcap.com/). Manual entry still works without it. If a character is missing, check Npcap and make sure only one roster window is syncing. Enter the world again with Kinex open if it missed the login.
+
+### Still manual
+
+- Enter combat power and weekly Conquest and Transcendence counts yourself.
+- If Craft or Buy is unknown, open the corresponding game menu or enter the count manually. Shared Buy below 16/16 still needs manual entry.
+
+**SHA-256 for Kinex.exe**
+
+`5232ec68a6cbad5058b542a81574343cb6f520cc9d30c8549fdb392c51b8a52c`

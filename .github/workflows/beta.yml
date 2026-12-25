@@ -1,7 +1,8 @@
-name: Publish Kinex beta 1
+name: Publish Kinex beta 2
 on:
   push:
     branches: [main]
+    paths: ['Kinex.exe']
   workflow_dispatch:
 permissions:
   contents: write
@@ -16,4 +17,4 @@ jobs:
       - env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create v1.0.0-beta.1 Kinex.exe Kinex.exe.sha256 --target "$GITHUB_SHA" --prerelease --title "Kinex v1.0.0-beta.1" --notes-file RELEASE-NOTES.md
+          gh release create v1.0.0-beta.2 Kinex.exe Kinex.exe.sha256 --target "$GITHUB_SHA" --prerelease --title "Kinex v1.0.0-beta.2" --notes-file RELEASE-NOTES.md
